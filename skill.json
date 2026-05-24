@@ -1,0 +1,157 @@
+{
+  "manifest": {
+    "publishingInformation": {
+      "locales": {
+        "en-US": {
+          "summary": "Sample Short Description",
+          "examplePhrases": [
+            "Alexa open hello world",
+            "hello",
+            "help"
+          ],
+          "keywords": [],
+          "name": "shabbat reminder",
+          "description": "Sample Full Description",
+          "smallIconUri": "file://assets/images/en-US_smallIconUri.png",
+          "largeIconUri": "file://assets/images/en-US_largeIconUri.png"
+        },
+        "en-CA": {
+          "summary": "creates reminders of shabbat times",
+          "examplePhrases": [
+            "Alexa, open shabbat reminder",
+            "",
+            ""
+          ],
+          "keywords": [],
+          "name": "shabbat reminder",
+          "description": "creates reminders of shabbat times",
+          "smallIconUri": "file://assets/images/en-CA_smallIconUri.png",
+          "largeIconUri": "file://assets/images/en-CA_largeIconUri.png"
+        },
+        "en-IN": {
+          "summary": "Creates reminders for Shabbat times",
+          "examplePhrases": [
+            "Alexa, open shabbat reminder"
+          ],
+          "keywords": [],
+          "name": "shabbat reminder",
+          "description": "Creates reminders for Shabbat times",
+          "smallIconUri": "file://assets/images/en-IN_smallIconUri.png",
+          "largeIconUri": "file://assets/images/en-IN_largeIconUri.png"
+        },
+        "en-AU": {
+          "summary": "Sample Short Description",
+          "examplePhrases": [
+            "Alexa open hello world",
+            "hello",
+            "help"
+          ],
+          "keywords": [],
+          "name": "shabbat reminder",
+          "description": "Sample Full Description",
+          "smallIconUri": "file://assets/images/en-AU_smallIconUri.png",
+          "largeIconUri": "file://assets/images/en-AU_largeIconUri.png"
+        },
+        "en-GB": {
+          "summary": "Sample Short Description",
+          "examplePhrases": [
+            "Alexa open hello world",
+            "hello",
+            "help"
+          ],
+          "keywords": [],
+          "name": "shabbat reminder",
+          "description": "Sample Full Description",
+          "smallIconUri": "file://assets/images/en-GB_smallIconUri.png",
+          "largeIconUri": "file://assets/images/en-GB_largeIconUri.png"
+        }
+      },
+      "automaticDistribution": {
+        "isActive": false
+      },
+      "isAvailableWorldwide": false,
+      "testingInstructions": "{\"ask_dist_username\":\"\",\"ask_dist_password\":\"\",\"ask_dist_testing_instructions\":\"Sample Testing Instructions.\"}",
+      "category": "RELIGION_AND_SPIRITUALITY",
+      "distributionMode": "PUBLIC",
+      "automaticClonedLocale": {
+        "locales": [
+          {
+            "source": "en-US"
+          }
+        ]
+      },
+      "distributionCountries": [
+        "CA",
+        "US"
+      ]
+    },
+    "apis": {
+      "custom": {
+        "endpoint": {
+          "uri": "arn:aws:lambda:us-east-1:300179012899:function:625c16e8-5119-4892-a6ab-a8abc2c25f6a:Release_0"
+        },
+        "interfaces": [],
+        "locales": {},
+        "regions": {
+          "EU": {
+            "endpoint": {
+              "uri": "arn:aws:lambda:eu-west-1:300179012899:function:625c16e8-5119-4892-a6ab-a8abc2c25f6a:Release_0"
+            }
+          },
+          "NA": {
+            "endpoint": {
+              "uri": "arn:aws:lambda:us-east-1:300179012899:function:625c16e8-5119-4892-a6ab-a8abc2c25f6a:Release_0"
+            }
+          },
+          "FE": {
+            "endpoint": {
+              "uri": "arn:aws:lambda:us-west-2:300179012899:function:625c16e8-5119-4892-a6ab-a8abc2c25f6a:Release_0"
+            }
+          }
+        }
+      }
+    },
+    "manifestVersion": "1.0",
+    "permissions": [
+      {
+        "name": "alexa:devices:all:address:country_and_postal_code:read"
+      },
+      {
+        "name": "alexa::alerts:reminders:skill:readwrite"
+      }
+    ],
+    "privacyAndCompliance": {
+      "allowsPurchases": false,
+      "locales": {
+        "en-US": {
+          "termsOfUseUrl": "https://github.com/yaronm/alexa_shabbat_reminder_skill/blob/master/privacyPolicy",
+          "privacyPolicyUrl": "https://github.com/yaronm/alexa_shabbat_reminder_skill/blob/master/privacyPolicy"
+        },
+        "en-CA": {
+          "termsOfUseUrl": "https://github.com/yaronm/alexa_shabbat_reminder_skill/blob/master/privacyPolicy",
+          "privacyPolicyUrl": "https://github.com/yaronm/alexa_shabbat_reminder_skill/blob/master/privacyPolicy"
+        },
+        "en-IN": {
+          "termsOfUseUrl": "https://github.com/yaronm/alexa_shabbat_reminder_skill/blob/master/privacyPolicy",
+          "privacyPolicyUrl": "https://github.com/yaronm/alexa_shabbat_reminder_skill/blob/master/privacyPolicy"
+        },
+        "en-AU": {
+          "termsOfUseUrl": "https://github.com/yaronm/alexa_shabbat_reminder_skill/blob/master/privacyPolicy",
+          "privacyPolicyUrl": "https://github.com/yaronm/alexa_shabbat_reminder_skill/blob/master/privacyPolicy"
+        },
+        "en-GB": {
+          "termsOfUseUrl": "https://github.com/yaronm/alexa_shabbat_reminder_skill/blob/master/privacyPolicy",
+          "privacyPolicyUrl": "https://github.com/yaronm/alexa_shabbat_reminder_skill/blob/master/privacyPolicy"
+        }
+      },
+      "containsAds": false,
+      "isExportCompliant": true,
+      "isChildDirected": false,
+      "shoppingKit": {
+        "isShoppingActionsEnabled": false,
+        "isAmazonAssociatesOnAlexaEnabled": false
+      },
+      "usesPersonalInfo": false
+    }
+  }
+}

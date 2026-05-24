@@ -1,0 +1,189 @@
+{
+  "interactionModel": {
+    "dialog": {
+      "intents": [
+        {
+          "slots": [
+            {
+              "name": "event",
+              "elicitationRequired": true,
+              "validations": [
+                {
+                  "values": [
+                    "shabbat over",
+                    "huvduluh",
+                    "shabbat out",
+                    "shubbut out",
+                    "candle lighting",
+                    "half dollar",
+                    "havdulluh",
+                    "candles",
+                    "have dollar",
+                    "havdallah",
+                    "the dollar",
+                    "הבדלה",
+                    "huvdulluh",
+                    "shabbos over",
+                    "shabbes",
+                    "שבת",
+                    "shabbat",
+                    "havdalah",
+                    "shabbos",
+                    "shabbos out",
+                    "shubbut over",
+                    "shubbut"
+                  ],
+                  "type": "isInSet",
+                  "prompt": "Slot.Validation.875564901483.1164789438310.313537217560"
+                },
+                {
+                  "type": "hasEntityResolutionMatch",
+                  "prompt": "Slot.Validation.875564901483.1164789438310.1332868956045"
+                }
+              ],
+              "type": "shabbosEvent",
+              "confirmationRequired": false,
+              "prompts": {
+                "elicitation": "Elicit.Slot.286059627788.1481446343594"
+              }
+            }
+          ],
+          "name": "getTimes",
+          "confirmationRequired": false,
+          "prompts": {}
+        }
+      ],
+      "delegationStrategy": "ALWAYS"
+    },
+    "languageModel": {
+      "intents": [
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NavigateHomeIntent",
+          "samples": []
+        },
+        {
+          "slots": [
+            {
+              "name": "event",
+              "type": "shabbosEvent"
+            }
+          ],
+          "name": "getTimes",
+          "samples": [
+            "when are {event}",
+            "when is {event}",
+            "when\u0027s {event}",
+            "when is {event}",
+            "when\u0027s {event}",
+            "what time is {event}"
+          ]
+        }
+      ],
+      "types": [
+        {
+          "values": [
+            {
+              "name": {
+                "synonyms": [
+                  "shabbes",
+                  "שבת",
+                  "shabbat",
+                  "shabbos",
+                  "shubbut"
+                ],
+                "value": "shabbat"
+              }
+            },
+            {
+              "name": {
+                "synonyms": [
+                  "the dollar",
+                  "have dollar",
+                  "half dollar",
+                  "הבדלה",
+                  "havdulluh",
+                  "havdalah",
+                  "huvduluh",
+                  "huvdulluh",
+                  "havdallah",
+                  "huvdulluh",
+                  "shabbos over",
+                  "shabbat over",
+                  "shabbos out",
+                  "shubbut over",
+                  "shubbut out",
+                  "shabbat over",
+                  "shabbat out",
+                  "shabbos over",
+                  "shabbos out",
+                  "havdallah"
+                ],
+                "value": "havdalah"
+              }
+            },
+            {
+              "name": {
+                "synonyms": [
+                  "candle lighting"
+                ],
+                "value": "candles"
+              }
+            }
+          ],
+          "name": "shabbosEvent"
+        }
+      ],
+      "invocationName": "shabbat reminder"
+    },
+    "prompts": [
+      {
+        "variations": [
+          {
+            "type": "PlainText",
+            "value": "Are you interested in shabbos, havdallah or candle lighting times?"
+          }
+        ],
+        "id": "Slot.Validation.879853592608.1414719186985.144051121612"
+      },
+      {
+        "variations": [
+          {
+            "type": "PlainText",
+            "value": "Are you interested in havdallha, shabbos, or candle lighting"
+          }
+        ],
+        "id": "Elicit.Slot.286059627788.1481446343594"
+      },
+      {
+        "variations": [
+          {
+            "type": "PlainText",
+            "value": "Are you interested in havdalla, shabbos, or candle lighting"
+          }
+        ],
+        "id": "Slot.Validation.875564901483.1164789438310.313537217560"
+      },
+      {
+        "variations": [
+          {
+            "type": "PlainText",
+            "value": "Are you interested in havdalla, shabbos, or candle lighting"
+          }
+        ],
+        "id": "Slot.Validation.875564901483.1164789438310.1332868956045"
+      }
+    ]
+  }
+}
