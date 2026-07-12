@@ -82,6 +82,8 @@ def getTimes(coords, tz, handler_input):
     url += str(coords[0])
     url += "&tzid="
     url += str(tz)
+    if(tz == "Asia/Jerusalem"):
+        url += "&b=40"
 
     # schedule reminders
     response = requests.get(url)
