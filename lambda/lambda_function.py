@@ -70,6 +70,9 @@ def getCoords(postalCode, handler_input):
     elif (postalCode.lower() == "9381003"):
         latitude = 31.7456
         longitude = 35.2341
+    elif (postalCode.lower() == "6350201"):
+        latitude = 32.0849
+        longitude = 34.7724
     else:
         logger.error("Unknown postal code="+postalCode)
     return (longitude, latitude)
@@ -82,7 +85,7 @@ def getTimes(coords, tz, handler_input):
     url += str(coords[0])
     url += "&tzid="
     url += str(tz)
-    if(tz == "Asia/Jerusalem"):
+    if(tz == "Asia/Jerusalem" and coords[1] < 32):
         url += "&b=40"
 
     # schedule reminders
